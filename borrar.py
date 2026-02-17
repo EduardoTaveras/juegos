@@ -21,10 +21,10 @@
 #     num1 += 1
 #     time.sleep(1)
 
-altura = 0
-capa = 1
+# altura = 0
+# capa = 1
 
-while True :
+# while True :
     
     
    
