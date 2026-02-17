@@ -14,5 +14,7 @@ while True:
     if user == 5: 
         break
     elif user == 4:
-        print
+        print ("Dividir")
+    elif user == 3:
+        print ("Multiplicar")
 
